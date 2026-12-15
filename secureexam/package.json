@@ -1,0 +1,40 @@
+{
+  "name": "secureexam",
+  "version": "1.0.0",
+  "description": "Plataforma segura para gerenciamento de exames médicos digitais (TCC – Engenharia de Computação, Centro Universitário META Amapá)",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "db:init": "node scripts/db-init.js",
+    "db:seed": "node scripts/seed.js",
+    "certs:dev": "node scripts/gen-dev-certs.js",
+    "setup": "npm run certs:dev && npm run db:init && npm run db:seed",
+    "test": "node --test --test-concurrency=1 test/*.test.js"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1190.0",
+    "@aws-sdk/s3-request-presigner": "^3.1190.0",
+    "@fontsource-variable/inter": "^5.3.2",
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.5.0",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "jsdom": "^31.3.0",
+    "node-forge": "^1.4.5"
+  }
+}
