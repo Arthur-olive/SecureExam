@@ -41,7 +41,6 @@ Contas de demonstração (só em desenvolvimento):
 | Médico (CRM-AP 67890) | paulo.reis@secureexam.dev | Medico2026Segura |
 | Administrador | admin@secureexam.dev | Admin2026Segura |
 
-Se você já tinha criado o banco antes de atualizar o código, rode `npm run db:init` de novo (é idempotente).
 
 ## Telas (Figma → código)
 
