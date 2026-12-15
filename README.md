@@ -26,7 +26,7 @@ Requisitos: Node.js 20+ e PostgreSQL 14+ (ou `docker compose up -d db`).
 
 ```bash
 npm install
-cp .env.example .env          # troque os segredos antes de qualquer uso real
+cp .env.example .env          
 npm run setup                 # gera certificados de TESTE, cria as tabelas e carrega dados de demonstração
 npm start                     # http://localhost:3000
 npm test                      # 41 testes (API + interface)
